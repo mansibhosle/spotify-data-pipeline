@@ -7,8 +7,9 @@ st.title("Spotify-style Music Catalog Analytics")
 st.caption("Synthetic portfolio demonstration | No live Spotify data")
 p=root/"data/genre_metrics.csv"
 if not p.exists():
-    st.info("Run python run.py first.")
-    st.stop()
+    from run import main
+    with st.spinner("Generating synthetic demonstration data"):
+        main()
 df=pd.read_csv(p)
 bad=pd.read_csv(root/"data/quarantine.csv")
 a,b,c=st.columns(3)
