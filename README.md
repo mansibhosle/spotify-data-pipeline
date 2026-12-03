@@ -46,3 +46,9 @@ Run the pipeline to generate assets/genre-preview.png, then launch Streamlit for
 [![CI](https://github.com/mansibhosle/spotify-data-pipeline/actions/workflows/demo.yml/badge.svg)](https://github.com/mansibhosle/spotify-data-pipeline/actions/workflows/demo.yml)
 
 The Streamlit app initializes synthetic outputs on first launch. For a clean local run, use `python run.py` and `python -m unittest test_demo`. Generated outputs are demonstration results, not original project evidence.
+
+## Original academic project results (resume-reported)
+
+Source: Mansi Bhosle's AI/Data Engineer resume, provided by the project owner. These are historical claims from the original academic work, not measurements produced by the current GitHub demo. They have not been independently reproduced or verified.
+
+The original resume describes incremental ingestion from the Spotify API to layered AWS S3 storage, AWS Glue/PySpark transformations and quality checks, Snowflake SQL analytics, and Power BI consumption. No numerical throughput, latency, record count, or quality improvement is reported in the resume; none is inferred here. Original cloud execution logs and dashboard results have not been supplied.
