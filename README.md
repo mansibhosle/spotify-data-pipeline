@@ -40,3 +40,9 @@ Tests cover duplicate prevention, stale update handling and quarantine of invali
 
 ## Preview
 Run the pipeline to generate assets/genre-preview.png, then launch Streamlit for the interactive dashboard.
+
+
+## Verification and dashboard
+[![CI](https://github.com/mansibhosle/spotify-data-pipeline/actions/workflows/demo.yml/badge.svg)](https://github.com/mansibhosle/spotify-data-pipeline/actions/workflows/demo.yml)
+
+The Streamlit app initializes synthetic outputs on first launch. For a clean local run, use `python run.py` and `python -m unittest test_demo`. Generated outputs are demonstration results, not original project evidence.
